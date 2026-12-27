@@ -1,5 +1,4 @@
 # data-analytics-practicas
-# data-analytics-practicas
 
 # Proyecto RetailPro – Análisis de Datos
 
