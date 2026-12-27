@@ -46,7 +46,7 @@ Se realizaron consultas para:
 
 ## Resultados del proyecto
 
-Se obtuvo una facturación de $6.444 en marzo de 2024, con 10 pedidos y un ticket promedio de $644,4
+Se obtuvo una facturación de $6.444 en marzo de 2024, con 10 pedidos y un ticket promedio de $644,40
 
 ## Conclusión
 
