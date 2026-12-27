@@ -4,11 +4,11 @@
 
 ## Descripción del proyecto
 
-RetailPro es un proyecto de análisis de datos orientado al estudio de las ventas de una empresa comercial. Su objetivo es organizar y consultar información para obtener resultados que faciliten la toma de decisiones.
+Proyecto práctico de análisis de ventas de RetailPro mediante SQL Server. Su objetivo es organizar y consultar información para obtener resultados que faciliten la toma de decisiones.
 
 ## Objetivo
 
-Desarrollar una base de datos que permita analizar las ventas, los clientes y los productos, utilizando consultas SQL para obtener información relevante del negocio.
+Desarrollar una base de datos que permita Analizar ventas, clientes, productos y categorías mediante consultas SQL para obtener información relevante del negocio.
 
 ## Herramientas utilizadas
 
@@ -46,7 +46,7 @@ Se realizaron consultas para:
 
 ## Resultados del proyecto
 
-El análisis permitió obtener información sobre la facturación mensual, el ticket promedio, los productos con mayor facturación y el comportamiento de los clientes.
+Se obtuvo una facturación de $6.444 en marzo de 2024, con 10 pedidos y un ticket promedio de $644,4
 
 ## Conclusión
 
